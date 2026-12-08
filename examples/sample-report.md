@@ -1,89 +1,119 @@
 # Long Tail Scout — Solana Long-Tail Research Report
 
-Generated: 2026-12-03T05:28:17.787Z (UTC) / 2026-12-03 12:28:17 (WIB)
+Generated: 2026-12-08T13:33:33.517Z (UTC) / 2026-12-08 20:33:33 (WIB)
 Mode: CoinGecko no-key (public endpoints only)
-Sources: CoinGecko API — onchain new_pools (Solana) · CoinGecko API — simple/price (SOL) · Solana JSON-RPC — getBalance, getTokenAccountsByOwner, getSlot · Jupiter Swap API — v1 quote (read-only)
+Sources: CoinGecko API — onchain new_pools (Solana) · CoinGecko API — simple/price (SOL) · Solana JSON-RPC — getBalance, getTokenAccountsByOwner, getSlot, getMultipleAccounts (mint safety) · Jupiter Swap API — v1 quote (read-only)
+Scanned 39 newest pools (1 duplicate-mint pools collapsed).
 
 > This report is research, not financial advice. New Solana tokens are
 > extremely volatile and many go to zero. Always verify before acting.
 
 ## SOL market context
 
-- SOL price: **$69.34** (-4.4% in 24h)
+- SOL price: **$59.94** (-2.1% in 24h)
 - _Data: CoinGecko API — https://www.coingecko.com/en/api (simple/price endpoint)._
 
 ## Wallet snapshot (read-only)
 
 - Address: `2D3uPQs8kXWztneZANqtb4TxJGoXPGNarDwgZNyPbEZC`
 - SOL balance: **0 SOL** (≈ $0)
-- SPL token accounts: none
-- Slot: 476,853,645
+- SPL + Token-2022 accounts: none
+- Holds none of the current watchlist tokens.
+- Slot: 479,010,181
 - _Data: Solana JSON-RPC (getBalance, getTokenAccountsByOwner, getSlot). Read-only; no private key is used._
 
 ## Watchlist — top 10 newly launched Solana tokens
 
-Ranked by the deterministic Long Tail score (momentum + volume + liquidity + activity + freshness, minus risk penalties). Data: CoinGecko Onchain API (new pools).
+Ranked by the deterministic Long Tail score v2 (multi-window momentum + volume level/acceleration + liquidity + activity + buy pressure + freshness, minus risk penalties). Verdict is the agent decision after mint-safety and execution checks. Data: CoinGecko Onchain API (new pools) + Solana RPC (mint safety).
 
-| # | Token | Price | 24h | Vol 24h | Reserve | Score | Verdict |
-|---|-------|-------|-----|---------|---------|-------|---------|
-| 1 | **ONE** (ONE MEME) | $0.000075503739 | +2.0% | $302,763.9 | $111,902.38 | **71.3** | WATCH |
-| 2 | **JETPACK** (Jetpack Wallet) | $0.000007723218 | +113.2% | $10,845.47 | $3,968.13 | **70.3** | WATCH |
-| 3 | **PQC** (Post-Quantum Cat) | $0.000123934449 | +22.0% | $4,219.34 | $119,780.79 | **59.9** | RESEARCH |
-| 4 | **1** (1 coin for everyone) | $0.000004683361 | +30.9% | $5,092.29 | $2,908.45 | **59.4** | RESEARCH |
-| 5 | **PAI** (Post AI Inu) | $0.00000248561 | +34.9% | $3,330.18 | $2,727.72 | **54.3** | RESEARCH |
-| 6 | **34%** (34percent) | $0.000002939994 | +49.0% | $256.58 | $2,276.31 | **47.4** | RESEARCH |
-| 7 | **QUNATUMMAS** (Quantummas) | $0.000002001766 | +21.9% | $1,609.16 | $1,562.79 | **46.6** | RESEARCH |
-| 8 | **RICK** (Gucci Rick) | $0.000003109639 | +57.3% | $118.96 | $2,429.96 | **45.9** | RESEARCH |
-| 9 | **MrBeast** (MrBeast) | $0.000002649739 | +17.8% | $365.25 | $2,043.57 | **44.4** | AVOID |
-| 10 | **DOOB** (DOOBIE) | $0.000002631607 | +35.0% | $58.89 | $2,077.62 | **42.7** | AVOID |
+| # | Token | DEX | Price | 24h | Buy% | Vol 24h | Reserve | Score | Safety | Verdict |
+|---|-------|-----|-------|-----|------|---------|---------|-------|--------|---------|
+| 1 | **XENA** (Schrödinger's Cat) | Pump.fun | $0.000005151412 | +117.6% | 62% | $3,259.33 | $3,253.96 | **66.7** | low | RESEARCH |
+| 2 | **Roth** (RothSol) | PumpSwap | $0.000012546984 | +10.1% | 92% | $2,256.89 | $21,716.77 | **63.6** | low | RESEARCH |
+| 3 | **Bird** (Birdcoin) | Pump.fun | $0.00000316476 | +56.1% | 58% | $1,937.94 | $2,243.35 | **59.7** | low | RESEARCH |
+| 4 | **GTA6** (GTA VI) | PumpSwap | $0.000043985193 | -0.0% | 73% | $9,551.39 | $80,038.39 | **59.1** | low | RESEARCH |
+| 5 | **CLDF** (CloudFlare Stonk) | Raydium Launchlab | $0.000002877116 | +27.8% | 52% | $1,656.14 | $3,145.6 | **54.3** | low | RESEARCH |
+| 6 | **CHILLPUP** (Just a chill pup) | Pump.fun | $0.00000331355 | -1.8% | 57% | $3,273.38 | $2,526.78 | **50.1** | low | RESEARCH |
+| 7 | **pruple** (purple) | Pump.fun | $0.000003671208 | +118.2% | 70% | $19.05 | $2,905.31 | **49.8** | low | RESEARCH |
+| 8 | **Kimchi** (Aura Final Boss) | Meteora DBC | $0.000024260174 | -0.0% | 100% | $855.14 | $24,090.72 | **49.2** | low | RESEARCH |
+| 9 | **CHILLPUP** (Just a chill pup) | Meteora DAMM V2 | $0.000007107589 | +4.8% | 67% | $430.06 | $11,694.66 | **44.2** | low | AVOID |
+| 10 | **Bird** (Birdcoin) | Pump.fun | $0.000003148319 | +1.0% | 42% | $1,760.36 | $2,496.91 | **42.9** | low | AVOID |
 
-- _Data: CoinGecko API — https://www.coingecko.com/en/api (onchain new_pools endpoint)._
+- _Data: CoinGecko API — https://www.coingecko.com/en/api (onchain new_pools endpoint); safety: Solana RPC getMultipleAccounts._
 
-## Deep dive — top 3
+## Deep dive + agent decision — top 3
 
-### ⭐ ONE — ONE MEME
+###  XENA — Schrödinger's Cat
 
-- Pool: `6er2nYrr3tgEwYELd5wcEoxt184ow3MyAK5J3kqG69F4` (3m old)
-- Price: $0.000075503739 · 24h +2.0% · 1h +2.0%
-- Volume 24h: $302,763.9 · 571 txns · Reserve: $111,902.38
-- FDV: not reported yet
-- Score: **71.3/100** (momentum 8.7 · volume 22.4 · liquidity 20.2 · activity 10 · freshness 10 · penalties 0)
-- ⚠️ FDV not reported by CoinGecko yet
-- Suggested action: Pantau ketat — cek kuote swap Jupiter di bawah, lalu putuskan sendiri.
-- Jupiter quote (read-only): 0.1 SOL → 92,890,064,633 ONE (raw units), price impact 0.0000%, 1 route step(s).
-- _Data: CoinGecko API — https://www.coingecko.com/en/api; quote: Jupiter Swap API (api.jup.ag). Read-only quote, no transaction._
-
-### ⭐ JETPACK — Jetpack Wallet
-
-- Pool: `F4o6xJKE2dYGr4vQZhpe8eAVhBbwAyuYDt4xLpsM66ao` (3m old)
-- Price: $0.000007723218 · 24h +113.2% · 1h +113.2%
-- Volume 24h: $10,845.47 · 259 txns · Reserve: $3,968.13
-- FDV: not reported yet
-- Score: **70.3/100** (momentum 22.1 · volume 15.2 · liquidity 13 · activity 10 · freshness 10 · penalties 0)
-- ⚠️ FDV not reported by CoinGecko yet
-- Suggested action: Pantau ketat — cek kuote swap Jupiter di bawah, lalu putuskan sendiri.
-- Jupiter quote (read-only): 0.1 SOL → 898,667,192,197 JETPACK (raw units), price impact 0.0041%, 1 route step(s).
-- _Data: CoinGecko API — https://www.coingecko.com/en/api; quote: Jupiter Swap API (api.jup.ag). Read-only quote, no transaction._
-
-###  PQC — Post-Quantum Cat
-
-- Pool: `FUp2Z7Mya2wooe2QFsy5kbMGNZrYDcNvuunU3nQbBMj6` (3m old)
-- Price: $0.000123934449 · 24h +22.0% · 1h +22.0%
-- Volume 24h: $4,219.34 · 24 txns · Reserve: $119,780.79
-- FDV: not reported yet
-- Score: **59.9/100** (momentum 15.2 · volume 13.1 · liquidity 20.4 · activity 1.2 · freshness 10 · penalties 0)
-- ⚠️ FDV not reported by CoinGecko yet
+- Pool: `H7yTcgdtgktKmVDyi9JJAnvaUQb7NPqrucRWmBSnqaMu` (2m old, Pump.fun) · [Solscan pool](https://solscan.io/account/H7yTcgdtgktKmVDyi9JJAnvaUQb7NPqrucRWmBSnqaMu) · [Solscan mint](https://solscan.io/token/DeVocHz4Ycwopu1AqiQwJBQGrUpndJt86zwNZpeZpump)
+- Price: $0.000005151412 · 5m +117.6% · 1h +117.6% · 6h +117.6% · 24h +117.6%
+- Volume: 1h $3,259.33 · 6h $3,259.33 · 24h $3,259.33 · 94 txns (58 buys / 36 sells) · Reserve: $3,253.96
+- FDV: $5,376.22
+- Score: **66.7/100** (momentum 21.1 · volume 13 · liquidity 11.1 · activity 4.7 · buy pressure 8.8 · freshness 8 · penalties 0)
+- ⚠️ Overheated: +118% in 5 minutes
+- ⚠️ Volume accelerating: 100% of 24h volume in the last hour
+- Mint safety (Solana RPC): risk **low**, program token-2022, decimals 6, mint authority renounced, freeze authority renounced.
+- Jupiter quote (read-only): 0.1 SOL → 2,710,857 XENA, price impact 0.0121%, 1 route step(s).
+- **Agent decision: RESEARCH** (confidence high, max position guardrail 0 SOL)
+  - ✓ CoinGecko score 66.7/100 (momentum 21.1, volume 13, liquidity 11.1, buy pressure 8.8).
+  - ✓ 62% of 24h transactions are buys (58 buys / 36 sells).
+  - ✓ Mint + freeze authority renounced on-chain.
+  - ✓ Jupiter routes it with 0.0121% price impact at 0.1 SOL.
+  - ✓ Wallet holds 0 SOL — watch only, no position possible.
+  - Next check: Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact.
 - Suggested action: Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.
-- Jupiter quote: unavailable — Jupiter HTTP 400 (no route yet for this token).
-- _Data: CoinGecko API — https://www.coingecko.com/en/api; quote: Jupiter Swap API (api.jup.ag). Read-only quote, no transaction._
+- _Data: CoinGecko API — https://www.coingecko.com/en/api; safety: Solana RPC; quote: Jupiter Swap API (api.jup.ag). Read-only, no transaction._
+
+###  Roth — RothSol
+
+- Pool: `8uF5SU3kQNUamCKBiXurNGcFXcHoLANGuxK1EmzanCyY` (3m old, PumpSwap) · [Solscan pool](https://solscan.io/account/8uF5SU3kQNUamCKBiXurNGcFXcHoLANGuxK1EmzanCyY) · [Solscan mint](https://solscan.io/token/2JKFkMhvPiB6zWzDexxrbMXZgPRhNCiL6fH8ELXzXLuh)
+- Price: $0.000012546984 · 5m +10.1% · 1h +10.1% · 6h +10.1% · 24h +10.1%
+- Volume: 1h $2,256.89 · 6h $2,256.89 · 24h $2,256.89 · 128 txns (118 buys / 10 sells) · Reserve: $21,716.77
+- FDV: $12,358.28
+- Score: **63.6/100** (momentum 10 · volume 12.5 · liquidity 14.7 · activity 6.4 · buy pressure 12 · freshness 8 · penalties 0)
+- ⚠️ Volume accelerating: 100% of 24h volume in the last hour
+- ⚠️ Buy pressure: 92% of 24h txns are buys
+- Mint safety (Solana RPC): risk **low**, program token-2022, decimals 6, mint authority renounced, freeze authority renounced.
+- Jupiter quote (read-only): 0.1 SOL → 442,476 Roth, price impact 0.0000%, 1 route step(s).
+- **Agent decision: RESEARCH** (confidence high, max position guardrail 0 SOL)
+  - ✓ CoinGecko score 63.6/100 (momentum 10, volume 12.5, liquidity 14.7, buy pressure 12).
+  - ✓ 92% of 24h transactions are buys (118 buys / 10 sells).
+  - ✓ Mint + freeze authority renounced on-chain.
+  - ✓ Jupiter routes it with 0.0000% price impact at 0.1 SOL.
+  - ✓ Wallet holds 0 SOL — watch only, no position possible.
+  - Next check: Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact.
+- Suggested action: Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.
+- _Data: CoinGecko API — https://www.coingecko.com/en/api; safety: Solana RPC; quote: Jupiter Swap API (api.jup.ag). Read-only, no transaction._
+
+###  Bird — Birdcoin
+
+- Pool: `AUFvonZDZmknnmugT1fi613xVk6JyiaaNbrZ6LM7wbdW` (3m old, Pump.fun) · [Solscan pool](https://solscan.io/account/AUFvonZDZmknnmugT1fi613xVk6JyiaaNbrZ6LM7wbdW) · [Solscan mint](https://solscan.io/token/EvoWsoCT3sYgc9PUKnhhMUdsndbAC89SrsMJMUsEpump)
+- Price: $0.00000316476 · 5m +56.1% · 1h +56.1% · 6h +56.1% · 24h +56.1%
+- Volume: 1h $1,937.94 · 6h $1,937.94 · 24h $1,937.94 · 73 txns (42 buys / 31 sells) · Reserve: $2,243.35
+- FDV: $3,120.68
+- Score: **59.7/100** (momentum 17.7 · volume 12.2 · liquidity 10.3 · activity 3.7 · buy pressure 7.8 · freshness 8 · penalties 0)
+- ⚠️ Overheated: +56% in 5 minutes
+- ⚠️ Volume accelerating: 100% of 24h volume in the last hour
+- Mint safety (Solana RPC): risk **low**, program token-2022, decimals 6, mint authority renounced, freeze authority renounced.
+- Jupiter quote (read-only): 0.1 SOL → 1,815,587 Bird, price impact 0.0082%, 1 route step(s).
+- **Agent decision: RESEARCH** (confidence high, max position guardrail 0 SOL)
+  - ✓ CoinGecko score 59.7/100 (momentum 17.7, volume 12.2, liquidity 10.3, buy pressure 7.8).
+  - ✓ 58% of 24h transactions are buys (42 buys / 31 sells).
+  - ✓ Mint + freeze authority renounced on-chain.
+  - ✓ Jupiter routes it with 0.0082% price impact at 0.1 SOL.
+  - ✓ Wallet holds 0 SOL — watch only, no position possible.
+  - Next check: Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact.
+- Suggested action: Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.
+- _Data: CoinGecko API — https://www.coingecko.com/en/api; safety: Solana RPC; quote: Jupiter Swap API (api.jup.ag). Read-only, no transaction._
 
 ## Methodology
 
-1. Fetch the newest Solana pools from CoinGecko Onchain API (new_pools).
-2. Score each pool 0–100 with a pure, deterministic function (see src/scoring.ts).
-3. Rank, then enrich the top 3 with a read-only Jupiter swap quote.
-4. Read the configured wallet (SOL + SPL accounts) via public Solana RPC.
-5. Save the raw API snapshot to output/snapshot.json so any report can be reproduced with `npm start -- --from-snapshot output/snapshot.json`.
+1. Fetch the newest Solana pools from CoinGecko Onchain API (new_pools); in demo-key mode also cross-check trending_pools.
+2. Score each pool 0–100 with a pure, deterministic function (multi-window momentum, volume acceleration, buy pressure — see src/scoring.ts); collapse duplicate mints.
+3. Read every ranked mint account on-chain (Solana RPC getMultipleAccounts): mint/freeze authority, supply, decimals, Token-2022.
+4. Enrich the top 3 with a read-only Jupiter swap quote; read the configured wallet (SOL + SPL + Token-2022) via public Solana RPC.
+5. Decision engine (src/decision.ts) combines score + safety + price impact + wallet into a verdict with reasons, blockers and a position guardrail.
+6. Save the raw snapshot to output/snapshot.json so any report can be reproduced byte-identically with `npm start -- --from-snapshot output/snapshot.json`.
 
 ---
 _Data: CoinGecko API — https://www.coingecko.com/en/api. This tool is not affiliated with CoinGecko, Solana, or Jupiter._

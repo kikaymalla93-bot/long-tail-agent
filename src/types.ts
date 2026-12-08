@@ -26,14 +26,27 @@ export interface PoolCandidate {
   fdvUsd: number | null;
   /** 24h trading volume in USD. */
   volumeH24Usd: number;
+  /** 1h / 6h trading volume in USD (volume-acceleration signal). */
+  volumeH1Usd?: number;
+  volumeH6Usd?: number;
   /** 24h price change in percent. */
   changeH24Pct: number;
   /** 1h price change in percent. */
   changeH1Pct: number;
+  /** 5m / 6h price change in percent (multi-window momentum). */
+  changeM5Pct?: number;
+  changeH6Pct?: number;
   /** Liquidity reserve in USD. */
   reserveUsd: number;
   /** Number of transactions in the last 24h. */
   txnsH24: number;
+  /** Buy/sell split — buy pressure is a core long-tail signal. */
+  buysH24?: number;
+  sellsH24?: number;
+  buysH1?: number;
+  sellsH1?: number;
+  buyersH24?: number;
+  sellersH24?: number;
   /** When the pool was created (ISO string from the API). */
   createdAt: string;
   /** DEX the pool lives on, when reported. */
@@ -57,9 +70,12 @@ export interface ScoredPool {
     volume: number;
     liquidity: number;
     activity: number;
+    buyPressure: number;
     freshness: number;
     penalties: number;
   };
+  /** Buys as a share of 24h transactions, 0..1, when CoinGecko reports it. */
+  buyShareH24: number | null;
 }
 
 /** SOL market context from CoinGecko. */
@@ -99,6 +115,51 @@ export interface SwapQuote {
   error?: string;
 }
 
+/**
+ * On-chain mint safety, read directly from Solana RPC (getMultipleAccounts,
+ * jsonParsed). This is the rug-risk layer CoinGecko data alone cannot see:
+ * a live freeze authority can freeze holders' accounts, a live mint
+ * authority can inflate supply at will.
+ */
+export interface MintSafety {
+  mint: string;
+  /** SPL Token or Token-2022 program that owns the mint account. */
+  program: "spl-token" | "token-2022" | "unknown";
+  decimals: number | null;
+  /** Raw supply string from the mint account. */
+  supply: string | null;
+  /** Null = renounced (nobody can mint more). */
+  mintAuthority: string | null;
+  /** Null = renounced (nobody can freeze holder accounts). */
+  freezeAuthority: string | null;
+  isInitialized: boolean;
+  /** Token-2022 extension names present on the mint (empty for SPL Token). */
+  extensions: string[];
+  risk: "low" | "medium" | "high" | "unknown";
+  notes: string[];
+}
+
+/**
+ * The agent's decision for one token: the deterministic score is only an
+ * input. The verdict also weighs mint safety, Jupiter price impact /
+ * routability, trending overlap, and what the wallet can actually afford —
+ * with the reasoning spelled out so a human can audit or override it.
+ */
+export interface AgentDecision {
+  mint: string;
+  symbol: string;
+  score: number;
+  /** Final verdict after safety/execution checks (may differ from score label). */
+  verdict: "WATCH" | "RESEARCH" | "AVOID";
+  confidence: "high" | "medium" | "low";
+  reasons: string[];
+  blockers: string[];
+  /** Suggested maximum position in SOL (0 = watch only). Never an order. */
+  maxPositionSol: number;
+  /** What would change this decision on the next run. */
+  nextCheck: string;
+}
+
 /** Full structured output of one scout run. */
 export interface ScoutReport {
   generatedAtUtc: string;
@@ -106,7 +167,15 @@ export interface ScoutReport {
   sol: SolContext | null;
   wallet: WalletSnapshot | null;
   poolsScanned: number;
+  /** Duplicate pools for an already-ranked mint that were collapsed. */
+  duplicatesRemoved: number;
   keyMode: "no-key" | "demo-key";
   ranked: ScoredPool[];
   quotes: Record<string, SwapQuote>;
+  /** Mint safety per ranked token mint (Solana RPC). */
+  safety: Record<string, MintSafety>;
+  /** Agent decision per ranked token mint. */
+  decisions: Record<string, AgentDecision>;
+  /** Mints also present in CoinGecko trending_pools (demo-key mode). */
+  trendingMints: string[];
 }
