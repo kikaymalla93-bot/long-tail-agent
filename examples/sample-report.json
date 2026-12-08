@@ -1,0 +1,847 @@
+{
+  "generatedAtUtc": "2026-12-08T13:33:33.517Z",
+  "dataSources": [
+    "CoinGecko API — onchain new_pools (Solana)",
+    "CoinGecko API — simple/price (SOL)",
+    "Solana JSON-RPC — getBalance, getTokenAccountsByOwner, getSlot, getMultipleAccounts (mint safety)",
+    "Jupiter Swap API — v1 quote (read-only)"
+  ],
+  "sol": {
+    "priceUsd": 59.94,
+    "change24hPct": -2.0911954643823583
+  },
+  "wallet": {
+    "address": "2D3uPQs8kXWztneZANqtb4TxJGoXPGNarDwgZNyPbEZC",
+    "slot": 479010181,
+    "solBalance": 0,
+    "solValueUsd": 0,
+    "tokenAccounts": []
+  },
+  "poolsScanned": 39,
+  "duplicatesRemoved": 1,
+  "keyMode": "no-key",
+  "ranked": [
+    {
+      "pool": {
+        "poolAddress": "H7yTcgdtgktKmVDyi9JJAnvaUQb7NPqrucRWmBSnqaMu",
+        "name": "XENA / SOL",
+        "baseMint": "DeVocHz4Ycwopu1AqiQwJBQGrUpndJt86zwNZpeZpump",
+        "baseSymbol": "XENA",
+        "baseName": "Schrödinger's Cat",
+        "quoteSymbol": "SOL",
+        "priceUsd": 0.0000051514118151426316,
+        "fdvUsd": 5376.219315,
+        "volumeH24Usd": 3259.3286949111,
+        "volumeH1Usd": 3259.3286949111,
+        "volumeH6Usd": 3259.3286949111,
+        "changeH24Pct": 117.64,
+        "changeH1Pct": 117.64,
+        "changeM5Pct": 117.64,
+        "changeH6Pct": 117.64,
+        "reserveUsd": 3253.9609,
+        "txnsH24": 94,
+        "buysH24": 58,
+        "sellsH24": 36,
+        "buysH1": 58,
+        "sellsH1": 36,
+        "buyersH24": 52,
+        "sellersH24": 23,
+        "createdAt": "2026-12-08T13:31:32Z",
+        "dex": "Pump.fun"
+      },
+      "score": 66.7,
+      "label": "RESEARCH",
+      "flags": [
+        "Overheated: +118% in 5 minutes",
+        "Volume accelerating: 100% of 24h volume in the last hour"
+      ],
+      "action": "Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.",
+      "buyShareH24": 0.6170212765957447,
+      "parts": {
+        "momentum": 21.1,
+        "volume": 13,
+        "liquidity": 11.1,
+        "activity": 4.7,
+        "buyPressure": 8.8,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "8uF5SU3kQNUamCKBiXurNGcFXcHoLANGuxK1EmzanCyY",
+        "name": "Roth / SOL",
+        "baseMint": "2JKFkMhvPiB6zWzDexxrbMXZgPRhNCiL6fH8ELXzXLuh",
+        "baseSymbol": "Roth",
+        "baseName": "RothSol",
+        "quoteSymbol": "SOL",
+        "priceUsd": 0.000012546983879628012,
+        "fdvUsd": 12358.27781,
+        "volumeH24Usd": 2256.8908010299,
+        "volumeH1Usd": 2256.8908010299,
+        "volumeH6Usd": 2256.8908010299,
+        "changeH24Pct": 10.108,
+        "changeH1Pct": 10.108,
+        "changeM5Pct": 10.108,
+        "changeH6Pct": 10.108,
+        "reserveUsd": 21716.7685,
+        "txnsH24": 128,
+        "buysH24": 118,
+        "sellsH24": 10,
+        "buysH1": 118,
+        "sellsH1": 10,
+        "buyersH24": 115,
+        "sellersH24": 9,
+        "createdAt": "2026-12-08T13:30:37Z",
+        "dex": "PumpSwap"
+      },
+      "score": 63.6,
+      "label": "RESEARCH",
+      "flags": [
+        "Volume accelerating: 100% of 24h volume in the last hour",
+        "Buy pressure: 92% of 24h txns are buys"
+      ],
+      "action": "Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.",
+      "buyShareH24": 0.921875,
+      "parts": {
+        "momentum": 10,
+        "volume": 12.5,
+        "liquidity": 14.7,
+        "activity": 6.4,
+        "buyPressure": 12,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "AUFvonZDZmknnmugT1fi613xVk6JyiaaNbrZ6LM7wbdW",
+        "name": "Bird / SOL",
+        "baseMint": "EvoWsoCT3sYgc9PUKnhhMUdsndbAC89SrsMJMUsEpump",
+        "baseSymbol": "Bird",
+        "baseName": "Birdcoin",
+        "quoteSymbol": "SOL",
+        "priceUsd": 0.0000031647596620916796,
+        "fdvUsd": 3120.677178,
+        "volumeH24Usd": 1937.9404512414,
+        "volumeH1Usd": 1937.9404512414,
+        "volumeH6Usd": 1937.9404512414,
+        "changeH24Pct": 56.084,
+        "changeH1Pct": 56.084,
+        "changeM5Pct": 56.084,
+        "changeH6Pct": 56.084,
+        "reserveUsd": 2243.351,
+        "txnsH24": 73,
+        "buysH24": 42,
+        "sellsH24": 31,
+        "buysH1": 42,
+        "sellsH1": 31,
+        "buyersH24": 36,
+        "sellersH24": 22,
+        "createdAt": "2026-12-08T13:30:47Z",
+        "dex": "Pump.fun"
+      },
+      "score": 59.7,
+      "label": "RESEARCH",
+      "flags": [
+        "Overheated: +56% in 5 minutes",
+        "Volume accelerating: 100% of 24h volume in the last hour"
+      ],
+      "action": "Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.",
+      "buyShareH24": 0.5753424657534246,
+      "parts": {
+        "momentum": 17.7,
+        "volume": 12.2,
+        "liquidity": 10.3,
+        "activity": 3.7,
+        "buyPressure": 7.8,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "J7ViivEo69wvKaWrwLPCZLP9EdojrRgTiXrxwMCJz6q9",
+        "name": "GTA6 / SOL",
+        "baseMint": "Kwb5nYfu2ixNQkBPMXhs9CGwb84NkDjovX3G8UqgSHx",
+        "baseSymbol": "GTA6",
+        "baseName": "GTA VI",
+        "quoteSymbol": "SOL",
+        "priceUsd": 0.00004398519308128465,
+        "fdvUsd": 43312.61066,
+        "volumeH24Usd": 9551.3908360516,
+        "volumeH1Usd": 9551.3908360516,
+        "volumeH6Usd": 9551.3908360516,
+        "changeH24Pct": -0.013,
+        "changeH1Pct": -0.013,
+        "changeM5Pct": -0.013,
+        "changeH6Pct": -0.013,
+        "reserveUsd": 80038.3919,
+        "txnsH24": 33,
+        "buysH24": 24,
+        "sellsH24": 9,
+        "buysH1": 24,
+        "sellsH1": 9,
+        "buyersH24": 17,
+        "sellersH24": 7,
+        "createdAt": "2026-12-08T13:31:18Z",
+        "dex": "PumpSwap"
+      },
+      "score": 59.1,
+      "label": "RESEARCH",
+      "flags": [
+        "Volume accelerating: 100% of 24h volume in the last hour",
+        "Buy pressure: 73% of 24h txns are buys"
+      ],
+      "action": "Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.",
+      "buyShareH24": 0.7272727272727273,
+      "parts": {
+        "momentum": 6,
+        "volume": 14.7,
+        "liquidity": 17.2,
+        "activity": 1.7,
+        "buyPressure": 11.5,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "BZUbja8aQ3qwbbwzatustWYooaxEPTwVu87F5NBAZEx5",
+        "name": "CLDF / NET",
+        "baseMint": "FoQyBkmfTWM57ocdNyUJPEwvd747joLyfdwHCNrsT8CQ",
+        "baseSymbol": "CLDF",
+        "baseName": "CloudFlare Stonk",
+        "quoteSymbol": "NET",
+        "priceUsd": 0.000002877115598330982,
+        "fdvUsd": 2877.115598,
+        "volumeH24Usd": 1656.1385084638,
+        "volumeH1Usd": 1656.1385084638,
+        "volumeH6Usd": 1656.1385084638,
+        "changeH24Pct": 27.803,
+        "changeH1Pct": 27.803,
+        "changeM5Pct": 27.803,
+        "changeH6Pct": 27.803,
+        "reserveUsd": 3145.5974,
+        "txnsH24": 29,
+        "buysH24": 15,
+        "sellsH24": 14,
+        "buysH1": 15,
+        "sellsH1": 14,
+        "buyersH24": 10,
+        "sellersH24": 11,
+        "createdAt": "2026-12-08T13:31:07Z",
+        "dex": "Raydium Launchlab"
+      },
+      "score": 54.3,
+      "label": "RESEARCH",
+      "flags": [
+        "Overheated: +28% in 5 minutes",
+        "Volume accelerating: 100% of 24h volume in the last hour"
+      ],
+      "action": "Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.",
+      "buyShareH24": 0.5172413793103449,
+      "parts": {
+        "momentum": 15.4,
+        "volume": 12,
+        "liquidity": 11,
+        "activity": 1.5,
+        "buyPressure": 6.4,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "ExoAqxt89i7AZJ5p4cY5DaybQp5ncqrmRp6JsKvpDtww",
+        "name": "CHILLPUP / CHILLGUY",
+        "baseMint": "8mNs8VFMAmpAJi2NoKe4HbVvYfz72sukVvokUhhYjmpX",
+        "baseSymbol": "CHILLPUP",
+        "baseName": "Just a chill pup",
+        "quoteSymbol": "CHILLGUY",
+        "priceUsd": 0.0000033135501457623244,
+        "fdvUsd": 3185.125768,
+        "volumeH24Usd": 3273.3819235088,
+        "volumeH1Usd": 3273.3819235088,
+        "volumeH6Usd": 3273.3819235088,
+        "changeH24Pct": -1.765,
+        "changeH1Pct": -1.765,
+        "changeM5Pct": -1.765,
+        "changeH6Pct": -1.765,
+        "reserveUsd": 2526.7805,
+        "txnsH24": 99,
+        "buysH24": 56,
+        "sellsH24": 43,
+        "buysH1": 56,
+        "sellsH1": 43,
+        "buyersH24": 42,
+        "sellersH24": 37,
+        "createdAt": "2026-12-08T13:30:43Z",
+        "dex": "Pump.fun"
+      },
+      "score": 50.1,
+      "label": "RESEARCH",
+      "flags": [
+        "Volume accelerating: 100% of 24h volume in the last hour"
+      ],
+      "action": "Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.",
+      "buyShareH24": 0.5656565656565656,
+      "parts": {
+        "momentum": 5.8,
+        "volume": 13.1,
+        "liquidity": 10.6,
+        "activity": 5,
+        "buyPressure": 7.6,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "3mTaq6x4Wq9Hd2GNNuhywS68XEJzm4kifZK1tc2WPoo8",
+        "name": "pruple / SOL",
+        "baseMint": "ABLFeJDiRH5XYJaJwW8AuDitr4Z3Emh87myVsB6fpump",
+        "baseSymbol": "pruple",
+        "baseName": "purple",
+        "quoteSymbol": "SOL",
+        "priceUsd": 0.00000367120761233981,
+        "fdvUsd": 7342.415224,
+        "volumeH24Usd": 19.0523190981,
+        "volumeH1Usd": 19.0523190981,
+        "volumeH6Usd": 19.0523190981,
+        "changeH24Pct": 118.177,
+        "changeH1Pct": 118.177,
+        "changeM5Pct": 118.177,
+        "changeH6Pct": 118.177,
+        "reserveUsd": 2905.3082,
+        "txnsH24": 10,
+        "buysH24": 7,
+        "sellsH24": 3,
+        "buysH1": 7,
+        "sellsH1": 3,
+        "buyersH24": 3,
+        "sellersH24": 2,
+        "createdAt": "2026-12-08T13:31:06Z",
+        "dex": "Pump.fun"
+      },
+      "score": 49.8,
+      "label": "RESEARCH",
+      "flags": [
+        "Overheated: +118% in 5 minutes",
+        "Very low 24h volume (< $100)"
+      ],
+      "action": "Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.",
+      "buyShareH24": 0.7,
+      "parts": {
+        "momentum": 21.1,
+        "volume": 1,
+        "liquidity": 10.8,
+        "activity": 0.5,
+        "buyPressure": 8.4,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "ERmbhb9VYprBxjWZudEu8yVQhPVXFsRdTpvEHFGBWzRV",
+        "name": "Kimchi / SOL",
+        "baseMint": "3mdBUaEYoGhNRaBvjJyz8nFdiJxERsYKUYVHco7T8zAP",
+        "baseSymbol": "Kimchi",
+        "baseName": "Aura Final Boss",
+        "quoteSymbol": "SOL",
+        "priceUsd": 0.000024260174189867718,
+        "fdvUsd": 24288.35462,
+        "volumeH24Usd": 855.1369843136,
+        "volumeH1Usd": 855.1369843136,
+        "volumeH6Usd": 855.1369843136,
+        "changeH24Pct": -0.041,
+        "changeH1Pct": -0.041,
+        "changeM5Pct": -0.041,
+        "changeH6Pct": -0.041,
+        "reserveUsd": 24090.7168,
+        "txnsH24": 6,
+        "buysH24": 6,
+        "sellsH24": 0,
+        "buysH1": 6,
+        "sellsH1": 0,
+        "buyersH24": 6,
+        "sellersH24": 0,
+        "createdAt": "2026-12-08T13:31:01Z",
+        "dex": "Meteora DBC"
+      },
+      "score": 49.2,
+      "label": "RESEARCH",
+      "flags": [
+        "Volume accelerating: 100% of 24h volume in the last hour"
+      ],
+      "action": "Riset lebih lanjut — tunggu konfirmasi volume sebelum bertindak.",
+      "buyShareH24": 1,
+      "parts": {
+        "momentum": 6,
+        "volume": 11,
+        "liquidity": 14.9,
+        "activity": 0.3,
+        "buyPressure": 9,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "EwiDjLpQJ4Z1G91YwsnSLgqk2fURUkknnKJgYttL7BnP",
+        "name": "CHILLPUP / SOL",
+        "baseMint": "t2EXseWACKTCTmKZuWs7H6SL7T6FG7sKJMvdYcHTMnd",
+        "baseSymbol": "CHILLPUP",
+        "baseName": "Just a chill pup",
+        "quoteSymbol": "SOL",
+        "priceUsd": 0.000007107588791163736,
+        "fdvUsd": 6454.532735,
+        "volumeH24Usd": 430.0616704685,
+        "volumeH1Usd": 430.0616704685,
+        "volumeH6Usd": 430.0616704685,
+        "changeH24Pct": 4.781,
+        "changeH1Pct": 4.781,
+        "changeM5Pct": 4.781,
+        "changeH6Pct": 4.781,
+        "reserveUsd": 11694.6632,
+        "txnsH24": 18,
+        "buysH24": 12,
+        "sellsH24": 6,
+        "buysH1": 12,
+        "sellsH1": 6,
+        "buyersH24": 12,
+        "sellersH24": 6,
+        "createdAt": "2026-12-08T13:31:36Z",
+        "dex": "Meteora DAMM V2"
+      },
+      "score": 44.2,
+      "label": "AVOID",
+      "flags": [],
+      "action": "Hindari untuk sekarang — sinyal terlalu lemah atau berisiko.",
+      "buyShareH24": 0.6666666666666666,
+      "parts": {
+        "momentum": 7.9,
+        "volume": 5.9,
+        "liquidity": 13.5,
+        "activity": 0.9,
+        "buyPressure": 8,
+        "freshness": 8,
+        "penalties": 0
+      }
+    },
+    {
+      "pool": {
+        "poolAddress": "8jdxksWiUtK5fEogpMUPNaLVPXhYEZ3Db7wa3byZu2r5",
+        "name": "Bird / MSFTx",
+        "baseMint": "7LWnwwjm4QtBVaJh2XqurEAuyGvXjV2bmEXWE8kQnoQm",
+        "baseSymbol": "Bird",
+        "baseName": "Birdcoin",
+        "quoteSymbol": "MSFTx",
+        "priceUsd": 0.0000031483190624997227,
+        "fdvUsd": 3276.038496,
+        "volumeH24Usd": 1760.3646496083,
+        "volumeH1Usd": 1760.3646496083,
+        "volumeH6Usd": 1760.3646496083,
+        "changeH24Pct": 0.973,
+        "changeH1Pct": 0.973,
+        "changeM5Pct": 0.973,
+        "changeH6Pct": 0.973,
+        "reserveUsd": 2496.9143,
+        "txnsH24": 38,
+        "buysH24": 16,
+        "sellsH24": 22,
+        "buysH1": 16,
+        "sellsH1": 22,
+        "buyersH24": 15,
+        "sellersH24": 17,
+        "createdAt": "2026-12-08T13:30:39Z",
+        "dex": "Pump.fun"
+      },
+      "score": 42.9,
+      "label": "AVOID",
+      "flags": [
+        "Volume accelerating: 100% of 24h volume in the last hour"
+      ],
+      "action": "Hindari untuk sekarang — sinyal terlalu lemah atau berisiko.",
+      "buyShareH24": 0.42105263157894735,
+      "parts": {
+        "momentum": 6.3,
+        "volume": 12.1,
+        "liquidity": 10.5,
+        "activity": 1.9,
+        "buyPressure": 4.1,
+        "freshness": 8,
+        "penalties": 0
+      }
+    }
+  ],
+  "quotes": {
+    "DeVocHz4Ycwopu1AqiQwJBQGrUpndJt86zwNZpeZpump": {
+      "mint": "DeVocHz4Ycwopu1AqiQwJBQGrUpndJt86zwNZpeZpump",
+      "inLamports": 100000000,
+      "outAmount": "2710856609581",
+      "priceImpactPct": 0.012094308295463485,
+      "routeSteps": 1,
+      "ok": true
+    },
+    "2JKFkMhvPiB6zWzDexxrbMXZgPRhNCiL6fH8ELXzXLuh": {
+      "mint": "2JKFkMhvPiB6zWzDexxrbMXZgPRhNCiL6fH8ELXzXLuh",
+      "inLamports": 100000000,
+      "outAmount": "442475984531",
+      "priceImpactPct": 0,
+      "routeSteps": 1,
+      "ok": true
+    },
+    "EvoWsoCT3sYgc9PUKnhhMUdsndbAC89SrsMJMUsEpump": {
+      "mint": "EvoWsoCT3sYgc9PUKnhhMUdsndbAC89SrsMJMUsEpump",
+      "inLamports": 100000000,
+      "outAmount": "1815587492363",
+      "priceImpactPct": 0.00817413361109706,
+      "routeSteps": 1,
+      "ok": true
+    }
+  },
+  "safety": {
+    "DeVocHz4Ycwopu1AqiQwJBQGrUpndJt86zwNZpeZpump": {
+      "mint": "DeVocHz4Ycwopu1AqiQwJBQGrUpndJt86zwNZpeZpump",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    },
+    "2JKFkMhvPiB6zWzDexxrbMXZgPRhNCiL6fH8ELXzXLuh": {
+      "mint": "2JKFkMhvPiB6zWzDexxrbMXZgPRhNCiL6fH8ELXzXLuh",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    },
+    "EvoWsoCT3sYgc9PUKnhhMUdsndbAC89SrsMJMUsEpump": {
+      "mint": "EvoWsoCT3sYgc9PUKnhhMUdsndbAC89SrsMJMUsEpump",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    },
+    "Kwb5nYfu2ixNQkBPMXhs9CGwb84NkDjovX3G8UqgSHx": {
+      "mint": "Kwb5nYfu2ixNQkBPMXhs9CGwb84NkDjovX3G8UqgSHx",
+      "program": "spl-token",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced."
+      ]
+    },
+    "FoQyBkmfTWM57ocdNyUJPEwvd747joLyfdwHCNrsT8CQ": {
+      "mint": "FoQyBkmfTWM57ocdNyUJPEwvd747joLyfdwHCNrsT8CQ",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    },
+    "8mNs8VFMAmpAJi2NoKe4HbVvYfz72sukVvokUhhYjmpX": {
+      "mint": "8mNs8VFMAmpAJi2NoKe4HbVvYfz72sukVvokUhhYjmpX",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    },
+    "ABLFeJDiRH5XYJaJwW8AuDitr4Z3Emh87myVsB6fpump": {
+      "mint": "ABLFeJDiRH5XYJaJwW8AuDitr4Z3Emh87myVsB6fpump",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "2000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    },
+    "3mdBUaEYoGhNRaBvjJyz8nFdiJxERsYKUYVHco7T8zAP": {
+      "mint": "3mdBUaEYoGhNRaBvjJyz8nFdiJxERsYKUYVHco7T8zAP",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    },
+    "t2EXseWACKTCTmKZuWs7H6SL7T6FG7sKJMvdYcHTMnd": {
+      "mint": "t2EXseWACKTCTmKZuWs7H6SL7T6FG7sKJMvdYcHTMnd",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    },
+    "7LWnwwjm4QtBVaJh2XqurEAuyGvXjV2bmEXWE8kQnoQm": {
+      "mint": "7LWnwwjm4QtBVaJh2XqurEAuyGvXjV2bmEXWE8kQnoQm",
+      "program": "token-2022",
+      "decimals": 6,
+      "supply": "1000000000000000",
+      "mintAuthority": null,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "extensions": [
+        "metadataPointer",
+        "tokenMetadata"
+      ],
+      "risk": "low",
+      "notes": [
+        "Mint + freeze authority renounced.",
+        "Token-2022 mint, benign extensions only (metadataPointer, tokenMetadata)."
+      ]
+    }
+  },
+  "trendingMints": [],
+  "decisions": {
+    "DeVocHz4Ycwopu1AqiQwJBQGrUpndJt86zwNZpeZpump": {
+      "mint": "DeVocHz4Ycwopu1AqiQwJBQGrUpndJt86zwNZpeZpump",
+      "symbol": "XENA",
+      "score": 66.7,
+      "verdict": "RESEARCH",
+      "confidence": "high",
+      "reasons": [
+        "CoinGecko score 66.7/100 (momentum 21.1, volume 13, liquidity 11.1, buy pressure 8.8).",
+        "62% of 24h transactions are buys (58 buys / 36 sells).",
+        "Mint + freeze authority renounced on-chain.",
+        "Jupiter routes it with 0.0121% price impact at 0.1 SOL.",
+        "Wallet holds 0 SOL — watch only, no position possible."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact."
+    },
+    "2JKFkMhvPiB6zWzDexxrbMXZgPRhNCiL6fH8ELXzXLuh": {
+      "mint": "2JKFkMhvPiB6zWzDexxrbMXZgPRhNCiL6fH8ELXzXLuh",
+      "symbol": "Roth",
+      "score": 63.6,
+      "verdict": "RESEARCH",
+      "confidence": "high",
+      "reasons": [
+        "CoinGecko score 63.6/100 (momentum 10, volume 12.5, liquidity 14.7, buy pressure 12).",
+        "92% of 24h transactions are buys (118 buys / 10 sells).",
+        "Mint + freeze authority renounced on-chain.",
+        "Jupiter routes it with 0.0000% price impact at 0.1 SOL.",
+        "Wallet holds 0 SOL — watch only, no position possible."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact."
+    },
+    "EvoWsoCT3sYgc9PUKnhhMUdsndbAC89SrsMJMUsEpump": {
+      "mint": "EvoWsoCT3sYgc9PUKnhhMUdsndbAC89SrsMJMUsEpump",
+      "symbol": "Bird",
+      "score": 59.7,
+      "verdict": "RESEARCH",
+      "confidence": "high",
+      "reasons": [
+        "CoinGecko score 59.7/100 (momentum 17.7, volume 12.2, liquidity 10.3, buy pressure 7.8).",
+        "58% of 24h transactions are buys (42 buys / 31 sells).",
+        "Mint + freeze authority renounced on-chain.",
+        "Jupiter routes it with 0.0082% price impact at 0.1 SOL.",
+        "Wallet holds 0 SOL — watch only, no position possible."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact."
+    },
+    "Kwb5nYfu2ixNQkBPMXhs9CGwb84NkDjovX3G8UqgSHx": {
+      "mint": "Kwb5nYfu2ixNQkBPMXhs9CGwb84NkDjovX3G8UqgSHx",
+      "symbol": "GTA6",
+      "score": 59.1,
+      "verdict": "RESEARCH",
+      "confidence": "medium",
+      "reasons": [
+        "CoinGecko score 59.1/100 (momentum 6, volume 14.7, liquidity 17.2, buy pressure 11.5).",
+        "73% of 24h transactions are buys (24 buys / 9 sells).",
+        "Mint + freeze authority renounced on-chain.",
+        "Wallet holds 0 SOL — watch only, no position possible."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact."
+    },
+    "FoQyBkmfTWM57ocdNyUJPEwvd747joLyfdwHCNrsT8CQ": {
+      "mint": "FoQyBkmfTWM57ocdNyUJPEwvd747joLyfdwHCNrsT8CQ",
+      "symbol": "CLDF",
+      "score": 54.3,
+      "verdict": "RESEARCH",
+      "confidence": "medium",
+      "reasons": [
+        "CoinGecko score 54.3/100 (momentum 15.4, volume 12, liquidity 11, buy pressure 6.4).",
+        "52% of 24h transactions are buys (15 buys / 14 sells).",
+        "Mint + freeze authority renounced on-chain.",
+        "Wallet holds 0 SOL — watch only, no position possible."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact."
+    },
+    "8mNs8VFMAmpAJi2NoKe4HbVvYfz72sukVvokUhhYjmpX": {
+      "mint": "8mNs8VFMAmpAJi2NoKe4HbVvYfz72sukVvokUhhYjmpX",
+      "symbol": "CHILLPUP",
+      "score": 50.1,
+      "verdict": "RESEARCH",
+      "confidence": "medium",
+      "reasons": [
+        "CoinGecko score 50.1/100 (momentum 5.8, volume 13.1, liquidity 10.6, buy pressure 7.6).",
+        "57% of 24h transactions are buys (56 buys / 43 sells).",
+        "Mint + freeze authority renounced on-chain.",
+        "Wallet holds 0 SOL — watch only, no position possible."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact."
+    },
+    "ABLFeJDiRH5XYJaJwW8AuDitr4Z3Emh87myVsB6fpump": {
+      "mint": "ABLFeJDiRH5XYJaJwW8AuDitr4Z3Emh87myVsB6fpump",
+      "symbol": "pruple",
+      "score": 49.8,
+      "verdict": "RESEARCH",
+      "confidence": "medium",
+      "reasons": [
+        "CoinGecko score 49.8/100 (momentum 21.1, volume 1, liquidity 10.8, buy pressure 8.4).",
+        "70% of 24h transactions are buys (7 buys / 3 sells).",
+        "Mint + freeze authority renounced on-chain.",
+        "Wallet holds 0 SOL — watch only, no position possible."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact."
+    },
+    "3mdBUaEYoGhNRaBvjJyz8nFdiJxERsYKUYVHco7T8zAP": {
+      "mint": "3mdBUaEYoGhNRaBvjJyz8nFdiJxERsYKUYVHco7T8zAP",
+      "symbol": "Kimchi",
+      "score": 49.2,
+      "verdict": "RESEARCH",
+      "confidence": "medium",
+      "reasons": [
+        "CoinGecko score 49.2/100 (momentum 6, volume 11, liquidity 14.9, buy pressure 9).",
+        "100% of 24h transactions are buys (6 buys / 0 sells).",
+        "Mint + freeze authority renounced on-chain.",
+        "Wallet holds 0 SOL — watch only, no position possible."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Re-run in 1h: upgrade needs rising h1 volume share plus a Jupiter route with <2% impact."
+    },
+    "t2EXseWACKTCTmKZuWs7H6SL7T6FG7sKJMvdYcHTMnd": {
+      "mint": "t2EXseWACKTCTmKZuWs7H6SL7T6FG7sKJMvdYcHTMnd",
+      "symbol": "CHILLPUP",
+      "score": 44.2,
+      "verdict": "AVOID",
+      "confidence": "medium",
+      "reasons": [
+        "CoinGecko score 44.2/100 (momentum 7.9, volume 5.9, liquidity 13.5, buy pressure 8).",
+        "67% of 24h transactions are buys (12 buys / 6 sells).",
+        "Mint + freeze authority renounced on-chain."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Skip. Reconsider only if authorities are renounced and liquidity deepens above $10k."
+    },
+    "7LWnwwjm4QtBVaJh2XqurEAuyGvXjV2bmEXWE8kQnoQm": {
+      "mint": "7LWnwwjm4QtBVaJh2XqurEAuyGvXjV2bmEXWE8kQnoQm",
+      "symbol": "Bird",
+      "score": 42.9,
+      "verdict": "AVOID",
+      "confidence": "medium",
+      "reasons": [
+        "CoinGecko score 42.9/100 (momentum 6.3, volume 12.1, liquidity 10.5, buy pressure 4.1).",
+        "42% of 24h transactions are buys (16 buys / 22 sells).",
+        "Mint + freeze authority renounced on-chain."
+      ],
+      "blockers": [],
+      "maxPositionSol": 0,
+      "nextCheck": "Skip. Reconsider only if authorities are renounced and liquidity deepens above $10k."
+    }
+  }
+}
